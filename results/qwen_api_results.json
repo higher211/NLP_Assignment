@@ -1,0 +1,39 @@
+{
+  "model": "qwen-plus (阿里百炼)",
+  "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "experiments": [
+    {
+      "method": "Zero-shot",
+      "model": "qwen-plus",
+      "samples": 100,
+      "f1": 0.5000,
+      "precision": 0.5455,
+      "recall": 0.4615,
+      "json_success_rate": 0.83,
+      "avg_time_s": 1.58,
+      "total_time_s": 158.0
+    },
+    {
+      "method": "Few-shot k=1",
+      "model": "qwen-plus",
+      "samples": 100,
+      "f1": 0.5127,
+      "precision": 0.5236,
+      "recall": 0.5023,
+      "json_success_rate": 0.94,
+      "avg_time_s": 1.67,
+      "total_time_s": 167.0
+    },
+    {
+      "method": "Few-shot k=3",
+      "model": "qwen-plus",
+      "samples": 100,
+      "f1": 0.4826,
+      "precision": 0.4952,
+      "recall": 0.4706,
+      "json_success_rate": 0.90,
+      "avg_time_s": 1.64,
+      "total_time_s": 164.0
+    }
+  ]
+}

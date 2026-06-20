@@ -1,0 +1,71 @@
+{
+  "method": "RoBERTa Full Fine-tuning",
+  "model": "hfl/chinese-roberta-wwm-ext",
+  "test_results": {
+    "f1": 0.7465,
+    "precision": 0.7124,
+    "recall": 0.784
+  },
+  "per_type": {
+    "address": {
+      "precision": 0.576,
+      "recall": 0.6234,
+      "f1": 0.5988
+    },
+    "company": {
+      "precision": 0.7114,
+      "recall": 0.8299,
+      "f1": 0.7661
+    },
+    "game": {
+      "precision": 0.744,
+      "recall": 0.7983,
+      "f1": 0.7702
+    },
+    "government": {
+      "precision": 0.6759,
+      "recall": 0.8636,
+      "f1": 0.7583
+    },
+    "movie": {
+      "precision": 0.7344,
+      "recall": 0.7344,
+      "f1": 0.7344
+    },
+    "name": {
+      "precision": 0.867,
+      "recall": 0.8946,
+      "f1": 0.8806
+    },
+    "organization": {
+      "precision": 0.6983,
+      "recall": 0.7518,
+      "f1": 0.7241
+    },
+    "position": {
+      "precision": 0.75,
+      "recall": 0.7638,
+      "f1": 0.7568
+    },
+    "scene": {
+      "precision": 0.5789,
+      "recall": 0.7516,
+      "f1": 0.6541
+    },
+    "micro avg": {
+      "precision": 0.7124,
+      "recall": 0.784,
+      "f1": 0.7465
+    },
+    "macro avg": {
+      "precision": 0.704,
+      "recall": 0.779,
+      "f1": 0.7381
+    },
+    "weighted avg": {
+      "precision": 0.7165,
+      "recall": 0.784,
+      "f1": 0.7475
+    }
+  }
+}

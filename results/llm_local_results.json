@@ -1,0 +1,38 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct",
+  "experiments": [
+    {
+      "method": "Zero-shot",
+      "model": "Qwen2.5-0.5B-Instruct",
+      "samples": 100,
+      "f1": 0.0803,
+      "precision": 0.0754,
+      "recall": 0.086,
+      "json_success_rate": 0.71,
+      "avg_time_s": 9.11,
+      "total_time_s": 911.19
+    },
+    {
+      "method": "Few-shot k=1",
+      "model": "Qwen2.5-0.5B-Instruct",
+      "samples": 100,
+      "f1": 0.0914,
+      "precision": 0.0747,
+      "recall": 0.1176,
+      "json_success_rate": 0.88,
+      "avg_time_s": 9.61,
+      "total_time_s": 961.34
+    },
+    {
+      "method": "Few-shot k=3",
+      "model": "Qwen2.5-0.5B-Instruct",
+      "samples": 100,
+      "f1": 0.1109,
+      "precision": 0.0899,
+      "recall": 0.1448,
+      "json_success_rate": 0.89,
+      "avg_time_s": 7.79,
+      "total_time_s": 779.18
+    }
+  ]
+}

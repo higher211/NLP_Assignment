@@ -1,0 +1,264 @@
+{
+  "run_status": "jobs_prepared",
+  "deck_name": "ppt_report",
+  "selected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+  "sample_generation_method": {
+    "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+    "tool_name": "scripts/image_gen.py",
+    "mode": "generate",
+    "prompt_source": "direct stdin prompt approved after sample generation for slide_04",
+    "size": "2048x1152",
+    "quality": "high",
+    "model": "gpt-image-2",
+    "approved_sample_path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+    "input_context_preparation": "Inspect approved sample as style reference before generation. For strict result charts, use image_gen.py edit --image with the required chart asset and preserve its data, labels, axes, legend and values.",
+    "handoff_rule": "Use this same backend/tool/config. Use generate for normal new slides; use edit only when the assigned job has strict input_images or is a repair."
+  },
+  "max_concurrent_slides": 6,
+  "slides": [
+    {
+      "slide_id": "slide_01",
+      "number": 1,
+      "title": "中文细粒度 NER 对比实验",
+      "job": "prompts/slide_01.json",
+      "out": "origin_image/slide_01.png",
+      "input_images": [],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": false,
+      "expected_generation_mode": "generate",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_02",
+      "number": 2,
+      "title": "项目工程与系统目标",
+      "job": "prompts/slide_02.json",
+      "out": "origin_image/slide_02.png",
+      "input_images": [],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": false,
+      "expected_generation_mode": "generate",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_03",
+      "number": 3,
+      "title": "实验设计与数据集",
+      "job": "prompts/slide_03.json",
+      "out": "origin_image/slide_03.png",
+      "input_images": [],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": false,
+      "expected_generation_mode": "generate",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_04",
+      "number": 4,
+      "title": "中文细粒度命名实体识别实现路线对比",
+      "job": "prompts/slide_04.json",
+      "out": "origin_image/slide_04.png",
+      "input_images": [],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": false,
+      "expected_generation_mode": "generate",
+      "status": "accepted",
+      "dispatch": null,
+      "result": {
+        "final_image": "origin_image/slide_04.png",
+        "accepted_sample": true
+      },
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_05",
+      "number": 5,
+      "title": "总体结果对比",
+      "job": "prompts/slide_05.json",
+      "out": "origin_image/slide_05.png",
+      "input_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig1_f1_comparison.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve bar chart data, labels, legend, colors and values; do not redraw or change the chart."
+        }
+      ],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": true,
+      "expected_generation_mode": "edit",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_06",
+      "number": 6,
+      "title": "多指标对比：P / R / F1",
+      "job": "prompts/slide_06.json",
+      "out": "origin_image/slide_06.png",
+      "input_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig2_prf_comparison.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve grouped bar chart data, labels, legend, colors and values."
+        }
+      ],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": true,
+      "expected_generation_mode": "edit",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_07",
+      "number": 7,
+      "title": "LoRA 深度分析",
+      "job": "prompts/slide_07.json",
+      "out": "origin_image/slide_07.png",
+      "input_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig6_lora_vs_roberta_radar.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve radar chart dimensions, labels, legend and values."
+        }
+      ],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": true,
+      "expected_generation_mode": "edit",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_08",
+      "number": 8,
+      "title": "实体类型差异与错误来源",
+      "job": "prompts/slide_08.json",
+      "out": "origin_image/slide_08.png",
+      "input_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig3_entity_analysis.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve entity type chart data, labels, difficulty markers and values."
+        }
+      ],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": true,
+      "expected_generation_mode": "edit",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_09",
+      "number": 9,
+      "title": "Prompting 分析：Few-shot 与稳定性",
+      "job": "prompts/slide_09.json",
+      "out": "origin_image/slide_09.png",
+      "input_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig4_fewshot_impact.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve line chart data, labels, legend, colors and values."
+        }
+      ],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": true,
+      "expected_generation_mode": "edit",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    },
+    {
+      "slide_id": "slide_10",
+      "number": 10,
+      "title": "结论与推荐方案",
+      "job": "prompts/slide_10.json",
+      "out": "origin_image/slide_10.png",
+      "input_images": [],
+      "style_reference_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+          "role": "approved sample slide style reference",
+          "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+        }
+      ],
+      "requires_context_images": false,
+      "expected_generation_mode": "generate",
+      "status": "pending",
+      "dispatch": null,
+      "result": null,
+      "blocker": null
+    }
+  ],
+  "updated_at": "2026-06-20T07:46:36Z"
+}

@@ -1,0 +1,58 @@
+{
+  "slide": 6,
+  "title": "多指标对比：P / R / F1",
+  "prompt": "# Codex PPT Slide Image Prompt\n\n## Canvas\n{\n  \"type\": \"16:9 full-slide PowerPoint image\",\n  \"language\": \"Chinese\",\n  \"slide_number\": 6,\n  \"render_slide_number\": false\n}\n\n## Deck Goal\n面向课程/项目答辩，汇报中文细粒度 NER 系统工程、实验设计、对比结果和方法建议。\n\n## Required Background\n{\n  \"deck_context\": {\n    \"source_summary\": \"项目围绕 CLUENER2020 中文细粒度命名实体识别任务，构建 RoBERTa 全参数微调、LLM Zero-shot/Few-shot Prompting、Qwen2.5-3B LoRA 微调三类实验路径，并用统一实体级 F1、Precision、Recall 和 JSON 成功率评估 11 组实验。\",\n    \"core_claim\": \"结构化 NER 任务中，RoBERTa 全参微调仍是最强基线；LoRA 以极低可训练参数接近全参效果，是资源受限场景的最佳折中；Prompting 适合少样本或快速原型，但受模型规模和输出稳定性限制。\",\n    \"canonical_terms\": [\n      \"CLUENER2020\",\n      \"中文细粒度 NER\",\n      \"RoBERTa 全参数微调\",\n      \"LLM Prompting\",\n      \"LoRA 参数高效微调\",\n      \"实体级 F1\",\n      \"JSON 成功率\"\n    ]\n  }\n}\n\n## Global Style\n{\n  \"name\": \"深色蓝色科技答辩模板\",\n  \"visual_direction\": \"深色科技感课程答辩 PPT，全页图像式幻灯片；深蓝/炭黑背景，亮蓝标题栏或分割线，白色中文正文，青蓝图标和线条，绿色强调 F1，橙色强调参数或风险；与已批准样张保持同一视觉系统。\",\n  \"color_palette\": \"deep navy, charcoal black, vivid blue, cyan accents, white text, green metrics, orange parameter highlights\",\n  \"typography\": \"大号粗体中文标题，清晰白色正文，短句 bullet，数据指标加粗高亮；避免小字堆叠。\",\n  \"texture_and_finish\": \"flat dark dashboard / academic technology report, subtle line icons and panels\",\n  \"deck_consistency\": \"保持样张的深色蓝色模板、卡片边框、图标语言和指标高亮；每页按内容角色变化布局。\"\n}\n\n## Style Reference Images To Inspect\n\n- Style Reference 1: D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png — approved sample slide style reference; match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful.\n\nInspect these images before generation to understand the approved deck style. Do not pass them to the image backend as input images unless this slide explicitly lists them under Input Images.\n\n## Input Images\n\n- Image 1: D:/VScode_Project/NLP_Assignment/report_figures/fig2_prf_comparison.png — strict input asset and main evidence figure; preserve grouped bar chart data, labels, legend, colors and values.\n\n\n## Slide\n{\n  \"number\": 6,\n  \"title\": \"多指标对比：P / R / F1\",\n  \"role\": \"data evidence\",\n  \"intent\": \"解释 RoBERTa 与 LoRA 在精确率和召回率上的不同优势。\"\n}\n\n## Text\n{\n  \"title\": \"多指标对比：P / R / F1\",\n  \"key_points\": [\n    \"RoBERTa 召回最高：Recall=0.7840\",\n    \"LoRA 精确率最高：Precision=0.7525\",\n    \"微调方法明显领先 Prompting\"\n  ],\n  \"speaker_focus\": null\n}\n\n## Layout\n{\n  \"composition\": \"左侧大图，右侧指标解释卡片。\"\n}\n\n## Visual Elements\n{\n  \"main_visual\": \"supplied PRF comparison chart with metric interpretation cards.\"\n}\n\n## Style Reference Rule\nUse the approved sample-slide style reference as visual guidance only. Match its palette, typography mood, density, texture, and overall visual identity. Do not copy its exact layout unless this slide's layout explicitly asks for it. For normal new slide generation, use the generate endpoint and express the inspected style through the prompt instead of attaching the sample as an edit input.\n\n## Input Image Handling Rules\nFor any input image marked as a strict input asset, include it visibly and preserve its content. Do not redraw, replace, relabel, or invent a similar figure. Scale and crop only as needed for composition while keeping the important labels, arrows, data, and relationships recognizable.\n\n## Universal Constraints\n- The final image itself must contain the title and key points.\n- Render Chinese text exactly and legibly; avoid garbled characters.\n- Keep the confirmed deck style consistent while varying layout by slide role.\n- No watermark, unrelated logo, or extra slide number.\n",
+  "out": "slide_06.png",
+  "candidate_out": "drafts/slide_06_candidate.png",
+  "input_images": [
+    {
+      "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig2_prf_comparison.png",
+      "role": "strict input asset and main evidence figure",
+      "fidelity": "preserve grouped bar chart data, labels, legend, colors and values."
+    }
+  ],
+  "style_reference_images": [
+    {
+      "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+      "role": "approved sample slide style reference",
+      "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+    }
+  ],
+  "requires_context_images": true,
+  "expected_generation_mode": "edit",
+  "expected_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+  "sample_generation_method": {
+    "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+    "tool_name": "scripts/image_gen.py",
+    "mode": "generate",
+    "prompt_source": "direct stdin prompt approved after sample generation for slide_04",
+    "size": "2048x1152",
+    "quality": "high",
+    "model": "gpt-image-2",
+    "approved_sample_path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+    "input_context_preparation": "Inspect approved sample as style reference before generation. For strict result charts, use image_gen.py edit --image with the required chart asset and preserve its data, labels, axes, legend and values.",
+    "handoff_rule": "Use this same backend/tool/config. Use generate for normal new slides; use edit only when the assigned job has strict input_images or is a repair."
+  },
+  "generation_contract": {
+    "must_use_selected_image_backend": true,
+    "must_match_sample_generation_method": true,
+    "default_mode": "generate",
+    "use_edit_only_when": [
+      "input_images is non-empty",
+      "repairing an existing generated slide"
+    ],
+    "must_inspect_style_reference_images": true,
+    "forbidden_final_image_methods": [
+      "local drawing/rendering scripts",
+      "Pillow-generated slides",
+      "SVG/HTML/CSS/canvas screenshots",
+      "python-pptx/PptxGenJS/native PPT layout screenshots",
+      "manually composited text/image overlays"
+    ],
+    "must_return": [
+      "backend_used",
+      "selected_source",
+      "qa_note"
+    ]
+  }
+}

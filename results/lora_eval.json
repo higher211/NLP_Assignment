@@ -1,0 +1,9 @@
+{
+  "method": "LLM + LoRA",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "test_samples": 100,
+  "f1": 0.7361,
+  "precision": 0.7525,
+  "recall": 0.7204,
+  "json_success_rate": 1.0
+}

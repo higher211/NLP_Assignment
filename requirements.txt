@@ -1,0 +1,36 @@
+# ============================
+# 中文细粒度 NER 实验 — 依赖
+# ============================
+# 硬件: Intel UHD Graphics 770 (CPU only)
+
+# ---------- 基础 ----------
+torch>=2.0.0
+numpy
+pandas
+tqdm
+
+# ---------- HuggingFace ----------
+transformers>=4.30.0
+datasets>=2.10.0
+accelerate>=0.20.0
+evaluate
+
+# ---------- RoBERTa NER ----------
+seqeval>=1.2.5
+
+# ---------- LoRA / QLoRA ----------
+peft>=0.5.0
+bitsandbytes>=0.41.0
+scipy
+
+# ---------- LLM API ----------
+openai>=1.0.0
+
+# ---------- 可视化 ----------
+matplotlib
+seaborn
+
+# ---------- 工具 ----------
+scikit-learn
+requests
+jsonlines

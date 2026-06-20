@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 环境
+.conda/
+.env/
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# 模型文件（太大，不上传）
+results/roberta/checkpoint-*/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+**/lora_results/
+**/qwen7b_lora/
+
+# 日志
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 论文 / PPT / 图表（生成产物，可选上传）
+# report_figures/*.pptx
+# report_figures/*.docx

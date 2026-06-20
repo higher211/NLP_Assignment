@@ -1,0 +1,261 @@
+{
+  "deck_name": "ppt_report",
+  "language": "Chinese",
+  "goal": "面向课程/项目答辩，汇报中文细粒度 NER 系统工程、实验设计、对比结果和方法建议。",
+  "deck_context": {
+    "source_summary": "项目围绕 CLUENER2020 中文细粒度命名实体识别任务，构建 RoBERTa 全参数微调、LLM Zero-shot/Few-shot Prompting、Qwen2.5-3B LoRA 微调三类实验路径，并用统一实体级 F1、Precision、Recall 和 JSON 成功率评估 11 组实验。",
+    "core_claim": "结构化 NER 任务中，RoBERTa 全参微调仍是最强基线；LoRA 以极低可训练参数接近全参效果，是资源受限场景的最佳折中；Prompting 适合少样本或快速原型，但受模型规模和输出稳定性限制。",
+    "canonical_terms": [
+      "CLUENER2020",
+      "中文细粒度 NER",
+      "RoBERTa 全参数微调",
+      "LLM Prompting",
+      "LoRA 参数高效微调",
+      "实体级 F1",
+      "JSON 成功率"
+    ]
+  },
+  "selected_image_backend": "scripts/image_gen.py --backend auto (codex-oauth)",
+  "max_concurrent_slides": 6,
+  "sample_generation_method": {
+    "backend_used": "scripts/image_gen.py --backend auto (codex-oauth)",
+    "tool_name": "scripts/image_gen.py",
+    "mode": "generate",
+    "prompt_source": "direct stdin prompt approved after sample generation for slide_04",
+    "size": "2048x1152",
+    "quality": "high",
+    "model": "gpt-image-2",
+    "approved_sample_path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+    "input_context_preparation": "Inspect approved sample as style reference before generation. For strict result charts, use image_gen.py edit --image with the required chart asset and preserve its data, labels, axes, legend and values.",
+    "handoff_rule": "Use this same backend/tool/config. Use generate for normal new slides; use edit only when the assigned job has strict input_images or is a repair."
+  },
+  "style": {
+    "name": "深色蓝色科技答辩模板",
+    "visual_direction": "深色科技感课程答辩 PPT，全页图像式幻灯片；深蓝/炭黑背景，亮蓝标题栏或分割线，白色中文正文，青蓝图标和线条，绿色强调 F1，橙色强调参数或风险；与已批准样张保持同一视觉系统。",
+    "color_palette": "deep navy, charcoal black, vivid blue, cyan accents, white text, green metrics, orange parameter highlights",
+    "typography": "大号粗体中文标题，清晰白色正文，短句 bullet，数据指标加粗高亮；避免小字堆叠。",
+    "texture_and_finish": "flat dark dashboard / academic technology report, subtle line icons and panels",
+    "deck_consistency": "保持样张的深色蓝色模板、卡片边框、图标语言和指标高亮；每页按内容角色变化布局。"
+  },
+  "approved_style_reference": {
+    "path": "D:/VScode_Project/NLP_Assignment/ppt_report/origin_image/slide_04.png",
+    "role": "approved sample slide style reference",
+    "fidelity": "match palette, typography mood, density, card style and icon language; do not copy exact layout unless useful."
+  },
+  "slides": [
+    {
+      "number": 1,
+      "title": "中文细粒度 NER 对比实验",
+      "role": "cover",
+      "intent": "建立汇报主题和三类方法对比框架。",
+      "key_points": [
+        "RoBERTa 全参数微调 vs LLM Prompting vs LoRA",
+        "CLUENER2020 · 10 类实体 · 11 组实验",
+        "系统工程 + 实验结果 + 场景建议"
+      ],
+      "layout": {
+        "composition": "大标题居中，副标题和实验标签置于下方，深色背景中用蓝色线条形成仪式感。"
+      },
+      "visual_elements": {
+        "main_visual": "抽象 NLP 网络节点、实体标签小块、对比实验线条。"
+      },
+      "constraints": [
+        "Keep text sparse and highly readable.",
+        "Do not render page number."
+      ]
+    },
+    {
+      "number": 2,
+      "title": "项目工程与系统目标",
+      "role": "architecture",
+      "intent": "说明整个系统工程结构和完成的能力闭环。",
+      "key_points": [
+        "统一对比三类中文 NER 实验路径",
+        "覆盖数据处理、训练推理、评估、图表和报告生成",
+        "核心模块：data、roberta_baseline、llm_prompting、llm_lora、utils、results"
+      ],
+      "local_context": {
+        "required_background": "工程目录包括 data/raw 与 data/processed；roberta_baseline 负责 BIO 数据集、模型训练和评估；llm_prompting 负责 Zero-shot/Few-shot；llm_lora 负责 Qwen2.5 LoRA 训练和推理；utils/metrics.py 统一计算实体级 F1 和 JSON 解析。"
+      },
+      "layout": {
+        "composition": "左侧工程树，右侧能力闭环卡片：数据、模型、评估、报告。"
+      },
+      "visual_elements": {
+        "main_visual": "技术架构图和模块卡片。"
+      }
+    },
+    {
+      "number": 3,
+      "title": "实验设计与数据集",
+      "role": "setup",
+      "intent": "交代数据集、实体类别、评估指标和实验矩阵。",
+      "key_points": [
+        "CLUENER2020：中文细粒度 NER 标准数据集",
+        "10 类实体，测试集 1074 条，平均约 37 字/条",
+        "指标：实体级 P/R/F1、JSON 成功率、推理耗时"
+      ],
+      "layout": {
+        "composition": "上方数据集概览卡，中央 10 类实体标签云，右侧评估指标小卡。"
+      },
+      "visual_elements": {
+        "main_visual": "数据集信息卡和指标仪表。"
+      }
+    },
+    {
+      "number": 4,
+      "title": "中文细粒度命名实体识别实现路线对比",
+      "role": "process",
+      "intent": "已批准样张：展示三类方法实现路径和统一评估管线。",
+      "key_points": [
+        "RoBERTa：BIO 标注 + TokenClassification",
+        "Prompting：Zero-shot / Few-shot + JSON 输出",
+        "LoRA：Qwen2.5-3B + 0.0597% 可训练参数"
+      ],
+      "layout": {
+        "composition": "approved sample slide; reuse existing final image."
+      },
+      "visual_elements": {
+        "main_visual": "三列方法卡片与底部流水线。"
+      },
+      "sample_approved": true,
+      "approved_sample": true
+    },
+    {
+      "number": 5,
+      "title": "总体结果对比",
+      "role": "data evidence",
+      "intent": "用 F1 柱状图证明不同范式的性能梯队。",
+      "key_points": [
+        "RoBERTa 最高：F1=0.7465",
+        "LoRA 接近最优：F1=0.7361，仅低 0.0104",
+        "GPT-5.5 Few-shot k=3 是 Prompting 最优：F1=0.6137"
+      ],
+      "required_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig1_f1_comparison.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve bar chart data, labels, legend, colors and values; do not redraw or change the chart."
+        }
+      ],
+      "layout": {
+        "composition": "大图表占据中下部，右上角三条结论 callout。"
+      },
+      "visual_elements": {
+        "main_visual": "supplied F1 comparison chart with dark slide frame and concise callouts."
+      }
+    },
+    {
+      "number": 6,
+      "title": "多指标对比：P / R / F1",
+      "role": "data evidence",
+      "intent": "解释 RoBERTa 与 LoRA 在精确率和召回率上的不同优势。",
+      "key_points": [
+        "RoBERTa 召回最高：Recall=0.7840",
+        "LoRA 精确率最高：Precision=0.7525",
+        "微调方法明显领先 Prompting"
+      ],
+      "required_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig2_prf_comparison.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve grouped bar chart data, labels, legend, colors and values."
+        }
+      ],
+      "layout": {
+        "composition": "左侧大图，右侧指标解释卡片。"
+      },
+      "visual_elements": {
+        "main_visual": "supplied PRF comparison chart with metric interpretation cards."
+      }
+    },
+    {
+      "number": 7,
+      "title": "LoRA 深度分析",
+      "role": "deep dive",
+      "intent": "突出 LoRA 的效率和性能平衡。",
+      "key_points": [
+        "仅训练 0.0597% 参数",
+        "F1=0.7361，接近 RoBERTa",
+        "Precision=0.7525，误报控制更强"
+      ],
+      "required_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig6_lora_vs_roberta_radar.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve radar chart dimensions, labels, legend and values."
+        }
+      ],
+      "layout": {
+        "composition": "上方四个指标卡，下方/右侧雷达图。"
+      },
+      "visual_elements": {
+        "main_visual": "supplied LoRA vs RoBERTa radar chart plus KPI cards."
+      }
+    },
+    {
+      "number": 8,
+      "title": "实体类型差异与错误来源",
+      "role": "error analysis",
+      "intent": "解释不同实体类型难度差异和系统主要错误。",
+      "key_points": [
+        "name 最容易：F1=0.8806",
+        "address 最难：F1=0.5988，跨度大且边界变化多",
+        "常见错误：边界错误、类型混淆、幻觉、JSON 格式错误"
+      ],
+      "required_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig3_entity_analysis.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve entity type chart data, labels, difficulty markers and values."
+        }
+      ],
+      "layout": {
+        "composition": "左侧实体类型图，右侧错误类型四象限。"
+      },
+      "visual_elements": {
+        "main_visual": "supplied entity analysis chart and error-type cards."
+      }
+    },
+    {
+      "number": 9,
+      "title": "Prompting 分析：Few-shot 与稳定性",
+      "role": "discussion",
+      "intent": "说明 Few-shot 影响和 JSON 输出稳定性。",
+      "key_points": [
+        "GPT-5.5：Zero-shot 0.5969 → k=3 0.6137",
+        "Qwen0.5B 相对提升明显，但绝对 F1 仍低",
+        "JSON 成功率：微调 100%，GPT-5.5 96-97%，Qwen0.5B 71-89%"
+      ],
+      "required_images": [
+        {
+          "path": "D:/VScode_Project/NLP_Assignment/report_figures/fig4_fewshot_impact.png",
+          "role": "strict input asset and main evidence figure",
+          "fidelity": "preserve line chart data, labels, legend, colors and values."
+        }
+      ],
+      "layout": {
+        "composition": "左侧 Few-shot 折线图，右侧 JSON 稳定性结论卡。"
+      },
+      "visual_elements": {
+        "main_visual": "supplied Few-shot line chart with JSON stability callouts."
+      }
+    },
+    {
+      "number": 10,
+      "title": "结论与推荐方案",
+      "role": "summary",
+      "intent": "给出最终结论和不同场景下的方法选择。",
+      "key_points": [
+        "有充足标注数据：RoBERTa 全参微调，F1 约 0.75",
+        "有限 GPU：LoRA + Qwen2.5-3B，F1 约 0.74",
+        "少样本/零样本：GPT-5.5 Prompting，适合快速原型"
+      ],
+      "layout": {
+        "composition": "三张结论卡 + 场景推荐表 + Q&A 收尾。"
+      },
+      "visual_elements": {
+        "main_visual": "recommendation matrix and closing cards."
+      }
+    }
+  ]
+}

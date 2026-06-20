@@ -1,0 +1,38 @@
+{
+  "model": "gpt-5.5",
+  "experiments": [
+    {
+      "method": "Zero-shot",
+      "model": "gpt-5.5",
+      "samples": 100,
+      "f1": 0.5969,
+      "precision": 0.5877,
+      "recall": 0.6063,
+      "json_success_rate": 0.96,
+      "avg_time_s": 5.49,
+      "total_time_s": 548.89
+    },
+    {
+      "method": "Few-shot k=1",
+      "model": "gpt-5.5",
+      "samples": 100,
+      "f1": 0.6066,
+      "precision": 0.5897,
+      "recall": 0.6244,
+      "json_success_rate": 0.97,
+      "avg_time_s": 6.88,
+      "total_time_s": 688.49
+    },
+    {
+      "method": "Few-shot k=3",
+      "model": "gpt-5.5",
+      "samples": 100,
+      "f1": 0.6137,
+      "precision": 0.5837,
+      "recall": 0.6471,
+      "json_success_rate": 0.97,
+      "avg_time_s": 5.79,
+      "total_time_s": 578.92
+    }
+  ]
+}
