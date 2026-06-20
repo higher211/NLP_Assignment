@@ -6,6 +6,7 @@
  统一交付文件，包含全部核心代码模块。
 
  使用方法：
+   运行 run.bat                       一键运行（数据下载 + 推理 + 报告）
    python nlp_ner_pipeline.py --help          查看所有命令
    python nlp_ner_pipeline.py roberta-train    训练 RoBERTa
    python nlp_ner_pipeline.py roberta-eval     评估 RoBERTa

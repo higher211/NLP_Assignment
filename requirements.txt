@@ -1,36 +1,39 @@
-# ============================
-# 中文细粒度 NER 实验 — 依赖
-# ============================
-# 硬件: Intel UHD Graphics 770 (CPU only)
+# ============================================================
+# 中文细粒度 NER 对比实验 — 环境依赖
+# ============================================================
+# 安装方式：pip install -r requirements.txt
+# Python 版本：>= 3.9
+# ============================================================
 
-# ---------- 基础 ----------
+# ---------- 核心深度学习框架 ----------
 torch>=2.0.0
-numpy
-pandas
-tqdm
+numpy>=1.24.0
 
-# ---------- HuggingFace ----------
+# ---------- HuggingFace 生态 ----------
 transformers>=4.30.0
 datasets>=2.10.0
 accelerate>=0.20.0
-evaluate
 
-# ---------- RoBERTa NER ----------
+# ---------- RoBERTa 全参数微调 ----------
 seqeval>=1.2.5
 
-# ---------- LoRA / QLoRA ----------
+# ---------- LoRA 参数高效微调 ----------
 peft>=0.5.0
 bitsandbytes>=0.41.0
-scipy
 
-# ---------- LLM API ----------
+# ---------- LLM API 调用 ----------
 openai>=1.0.0
+requests>=2.28.0
 
-# ---------- 可视化 ----------
-matplotlib
-seaborn
+# ---------- 数据处理 ----------
+pandas>=1.5.0
+tqdm>=4.64.0
+jsonlines>=3.0.0
 
-# ---------- 工具 ----------
-scikit-learn
-requests
-jsonlines
+# ---------- 图表与可视化 ----------
+matplotlib>=3.7.0
+
+# ---------- 论文/PPT 生成（可选）----------
+# python-docx      # Word 论文（pip install python-docx）
+# python-pptx      # PPT 汇报（pip install python-pptx）
+

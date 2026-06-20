@@ -92,31 +92,28 @@
 
 ## 快速开始
 
-```bash
-# 安装依赖
-pip install -r requirements.txt
+### 方式 1：一键运行（推荐）
 
-# 推荐使用统一交付脚本
-python nlp_ner_pipeline.py download-data
-python nlp_ner_pipeline.py roberta-train
-python nlp_ner_pipeline.py generate-report
-python nlp_ner_pipeline.py --help  # 查看全部命令
+```bash
+# Windows 双击 run.bat 或运行：
+run.bat
 ```
 
-### Day 5: 汇总对比 + 写报告
+### 方式 2：分步执行
 
 ```bash
-# 汇总对比 + 生成图表
-python -c "
-import json, os, glob
-results = {}
-for f in glob.glob('results/*.json') + glob.glob('results/**/*.json'):
-    with open(f) as fp:
-        data = json.load(fp)
-        name = data.get('method', os.path.basename(f))
-        results[name] = data
-print(json.dumps(results, indent=2, ensure_ascii=False))
-"
+# 1. 安装依赖
+pip install -r requirements.txt
+
+# 2. 使用统一交付脚本
+python nlp_ner_pipeline.py download-data     # 下载数据
+python nlp_ner_pipeline.py roberta-train      # 训练 RoBERTa
+python nlp_ner_pipeline.py roberta-eval       # 评估 RoBERTa
+python nlp_ner_pipeline.py llm-local          # 本地 LLM 推理
+python nlp_ner_pipeline.py generate-report    # 生成报告
+python nlp_ner_pipeline.py --help             # 查看全部命令
+```
+
 ```
 
 ---
